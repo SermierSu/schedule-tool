@@ -1,0 +1,2 @@
+openpyxl>=3.0
+chinese-calendar>=1.0  # 可选：仅中国节假日模式需要，不使用可删除此行
